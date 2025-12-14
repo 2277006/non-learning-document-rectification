@@ -1,4 +1,4 @@
-# non-learning-document-rectification
+# A Non-Learning-Based Pipeline for Geometric Rectification of Curved Document Images 
 
 Smartphone-based document scanning has become increasingly common; however, geometric distortions and illumination inconsistencies introduced during image capture often degrade document readability and OCR performance.
 This repository presents a non-learning-based image processing pipeline that automatically rectifies curved and crumpled document images using only low-level visual cues.
